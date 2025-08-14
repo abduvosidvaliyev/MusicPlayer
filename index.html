@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider Music</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="https://i.pinimg.com/736x/0b/70/f2/0b70f27d71d5fedb10848fe981abdcbd.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="Card">
+            <header class="footer">
+                <div class="title">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="spider spiderRotate">
+                        <ellipse cx="12" cy="12" rx="3" ry="4" fill="currentColor"></ellipse>
+                        <circle cx="12" cy="10" r="2" fill="currentColor"></circle>
+                        <path d="M9 8L6 5M15 8L18 5M9 12L5 10M15 12L19 10M9 16L6 19M15 16L18 19M9 14L5 16M15 14L19 16"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                        <circle cx="11" cy="9.5" r="0.5" fill="white"></circle>
+                        <circle cx="13" cy="9.5" r="0.5" fill="white"></circle>
+                    </svg>
+                    <h3>
+                        Spider Music
+                        <span>
+                            Web of Sounds
+                        </span>
+                    </h3>
+                </div>
+                <i class="fa-solid fa-ellipsis dots active icon"></i>
+            </header>
+            <section class="things">
+                <label htmlFor="search" class="search">
+                    <i class="bi bi-search"></i>
+                    <input type="text" id="search" class="focus" placeholder="Search for music...">
+                </label>
+                <div class="pages">
+
+                </div>
+                <div class="songs">
+
+                </div>
+                <div class="controls">
+                    <div class="title">
+                        <div class="songName">
+                            <div class="favicon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                    class="text-red-400">
+                                    <ellipse cx="12" cy="12" rx="3" ry="4" fill="currentColor"></ellipse>
+                                    <circle cx="12" cy="10" r="2" fill="currentColor"></circle>
+                                    <path
+                                        d="M9 8L6 5M15 8L18 5M9 12L5 10M15 12L19 10M9 16L6 19M15 16L18 19M9 14L5 16M15 14L19 16"
+                                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                                    <circle cx="11" cy="9.5" r="0.5" fill="white"></circle>
+                                    <circle cx="13" cy="9.5" r="0.5" fill="white"></circle>
+                                </svg>
+                            </div>
+                            <div class="h4 songTitle">
+                                <h4></h4>
+                                <span></span>
+                            </div>
+                        </div>
+                        <i class="elem"></i>
+                    </div>
+                    <div class="line">
+                        <div class="lineChild"></div>
+                    </div>
+                    <div class="controlButton">
+                        <i class="fa-solid fa-shuffle i active"></i>
+                        <i class="bi bi-caret-left i active"></i>
+                        <div class="playPause">
+                            <!-- <i class="bi bi-play"></i> -->
+                        </div>
+                        <i class="bi bi-caret-right i active"></i>
+                        <div class="volume">
+                            <i class="bi bi-volume-up i"></i>
+                            <div class="volumeControl">
+                                <div class="volumeChild"></div>
+                            </div>
+                        </div>
+                        <i class="bi bi-repeat i active"></i>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="version">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-red-400 spiderRotate">
+                <ellipse cx="12" cy="12" rx="3" ry="4" fill="currentColor"></ellipse>
+                <circle cx="12" cy="10" r="2" fill="currentColor"></circle>
+                <path d="M9 8L6 5M15 8L18 5M9 12L5 10M15 12L19 10M9 16L6 19M15 16L18 19M9 14L5 16M15 14L19 16"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                <circle cx="11" cy="9.5" r="0.5" fill="white"></circle>
+                <circle cx="13" cy="9.5" r="0.5" fill="white"></circle>
+            </svg>
+            <span>Spider Music v1.0</span>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>
